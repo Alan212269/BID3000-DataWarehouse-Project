@@ -1,0 +1,20 @@
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore raw dataset files
+*.csv
+*.xlsx
+*.zip
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.log
+*.tmp
+*.bak
+
+# Ignore Power BI auto backup files
+*.pbix.local
